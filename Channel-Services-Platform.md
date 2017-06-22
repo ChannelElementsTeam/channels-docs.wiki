@@ -27,3 +27,12 @@ Review each of the following parts of this protocol:
 
 [Discovery](./Discovery.md)
 
+[Channel Creation](./Channel-Creation.md)
+
+[Channel Sharing](./Channel-Sharing.md)
+
+[Channel Socket](./Channel-Socket.md)
+
+[Channel Participation](./Channel-Participation.md)
+
+[Message Delivery](./Message-Delivery.md)
