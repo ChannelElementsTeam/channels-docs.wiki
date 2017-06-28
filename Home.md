@@ -21,7 +21,7 @@ Channel Elements (or just "Channels") is a new distributed open-source communica
 
 ### Motivation
 
-Our motivation as developers is to re-introduce innovation into internet communications -- leading to a natural open platform replacement for email and chat, with no corporation in control.  [read more](./Motification.md)
+Our motivation as developers is to re-introduce innovation into internet communications -- leading to a natural open platform replacement for email and chat, with no corporation in control.  [read more](./Motivation.md)
 
 ### How It Looks to an End User
 
