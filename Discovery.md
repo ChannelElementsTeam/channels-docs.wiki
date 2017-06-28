@@ -8,39 +8,38 @@ The client will first check to see if this is a fully qualified URL that include
 
 Having determined the appropriate URL, the client fetches the service provider information:
 
-    GET https://example.org/channel-elements.json
+```
+GET https://example.org/channel-elements.json
     
-    200 OK
-    {
-      "protocol": "https://channelelements.com/protocols/client-server/0.1.0",
-      "services": {
-        "providerUrl": "https://example.org/channel-elements.json",
-        "serviceHomeUrl": "https://example.org/channelElementsServices.html",
-        "registrationUrl": "https://example.org/d/register",
-        "accountUrl": "https://example.org/d/account",
-        "createChannelUrl": "https://example.org/d/channels/create",
-        "channelListUrl": "https://example.org/d/channels",
-        "sharingUrl": "https://example.org/d/share"
-      },
-      "provider": {
-        "name": "Bob's Services",
-        "logo": "https://example.org/bob/channel-elements/logo.png",
-        "homepage": "https://example.org/bob/channel-elements",
-        "details": {...}
-      },
-      "implementation": {
-        "name": "Joe's ChannelElement Server",
-        "logo": "https://example.org/joe/channel-elements/logo.png",
-        "homepage": "https://example.org/joe/channel-elements",
-        "version": "0.0.1",
-        "details": {...}
-      }
+200 OK
+  {
+    "protocol": "https://channelelements.com/protocols/client-server/0.2.0",
+    "provider": {
+      "name": "Example Services",
+      "logo": "https://example.org/bob/channel-elements/logo.png",
+      "homepage": "https://example.org/bob/channel-elements",
+      "details": {...}
+    },
+    "implementation": {
+      "name": "Sample ChannelElement Server",
+      "logo": "https://example.org/joe/channel-elements/logo.png",
+      "homepage": "https://example.org/joe/channel-elements",
+      "version": "0.0.1",
+      "details": {...}
     }
+    "serviceEndpoints": {
+      "descriptionUrl": "https://example.org/channel-elements.json",
+      "homeUrl": "https://example.org/channelElementsServices.html",
+      "serviceUrl": "https://example.org/d/services"
+    }
+  }
+```
 
-The **protocolVersion** tells the client which version of the Channel Elements Service specification it supports.  This version will change as the client-server specification evolves.
-
-The **services** provides a list of named URLs where the client can find specific service endpoints on this service provider.  Each service provider may organize their endpoints at different URLs.
+The **protocol** tells the client which version of the Channel Elements Service specification it supports.  This version will change as the client-server specification evolves.
 
 The **provider** includes information about the service provider.  
 
 The **implementation** includes information about the implementation of the code being used by the server.  This is optional, but for open providers makes it clear what code they are using to provide their services.  We hope to see that the implementation homepage points to a GitHub project.
+
+The **serviceEndpoints** provides a list of named URLs where the client can find specific service endpoints on this service provider.  Each service provider may organize their endpoints at different URLs.  The most important URL is the **serviceUrl** which is used for accessing REST services for this provider.
+
