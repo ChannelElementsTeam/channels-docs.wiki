@@ -1,5 +1,3 @@
-# Architecture
-
 ## Elements
 
 A ChannelElements network consists of multiple service providers, multiple clients, multiple contracts, and multiple components.  Anyone can develop a compliant service provider.  Anyone can operate their own service provider.  Anyone can develop a compliant client, contract, and/or component.  Any client will interoperate with multiple service providers concurrently.  Service providers do not need to know about each other.  Clients using different implementations can interoperate and use different ways to present the same conversation to the user.
@@ -21,23 +19,23 @@ Channels are multiplexed together on a _channel socket_ between a client and the
 Let's start from a new ChannelElements client that has no prior association to any specific service provider, and see what it takes to get a channel up and running.  The client proceeds as follows, using input from the user when necessary:
 
 1. [select a channel contract](./Channel-Contracts)
-2. [select a service provider](./Selecting-a-service-provider)
-3. [create a channel](./Creating-a-channel)
-4. [open a socket](./Channel-Sockets)
-5. [join the channel](./Joining-a-channel)
+1. [select a service provider](./Selecting-a-service-provider)
+1. [create a channel](./Creating-a-channel)
+1. [open a socket](./Channel-Sockets)
+1. [join the channel](./Joining-a-channel)
 
 When the channel is to be shared with someone else:
 
 1. [get a sharing code](./Sharing-a-channel)
-2. make that share code available to one or more other people (through any means of communicating a URL, including a different channel)
+1. make that share code available to one or more other people (through any means of communicating a URL, including a different channel)
 
 Someone with the share code gives it to their client which will:
 
 1. [fetch information about the share code](./Using-a-share-code)
-2. [accept the invitation](./Accept-an-invitation)
-3. [open a socket](./Channel-Sockets)
-4. [join the channel](./Joining-a-channel)
-5. [fetch history](./Channel-History)
+1. [accept the invitation](./Accept-an-invitation)
+1. [open a socket](./Channel-Sockets)
+1. [join the channel](./Joining-a-channel)
+1. [fetch history](./Channel-History)
 
 When anyone joins or leaves a channel, the channel server will deliver in-band control notifications telling other active participants about that change.  In this way, each client can keep track of presence of members in each channel.
 

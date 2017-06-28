@@ -1,4 +1,3 @@
-<!-- markdownlint-disable MD041 -->
 To create a channel, a client issues a REST request to a service provider containing the information needed to establish that channel.  If the provider returns a 200 success code, the channel has been created and is available for use.
 
 For example, imagine a user, Bob, who wants to create a channel.  He provides his identification information and his private key to his client who generates the following identification information:
@@ -11,12 +10,12 @@ For example, imagine a user, Bob, who wants to create a channel.  He provides hi
   "name": "bob",
   "imageUrl": "https://example.org/pictures/bob.png",
   "contactMeShareCode": "https://example.org/i/31VFUm",
-  "extensions": {}
+  "extensions": {},
   "signedAt": 1498516556691,
 }
 ```
 
-The client send uses JWS to sign this identification information and is ready to make a REST request to create a channel.  
+The client send uses JWS to sign this identification information and is ready to make a REST request to create a channel.
 
 Notice that the identity field in the request includes both Bob's public key (since the server does not know him yet) and the base64-encoded signature.  When decoded using the public key, the server (and other members) will have the full set of identification as well as assurance that whoever has the associated private key has signed it.
 
