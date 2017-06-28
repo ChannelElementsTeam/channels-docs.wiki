@@ -25,14 +25,14 @@ Clients interact with service providers using REST APIs over https and, later, u
 
 Review each of the following parts of this protocol:
 
-[Discovery](./Discovery.md)
+[Discovery](./Discovery)
 
-[Channel Creation](./Channel-Creation.md)
+[Channel Creation](./Channel-Creation)
 
-[Channel Sharing](./Channel-Sharing.md)
+[Channel Sharing](./Channel-Sharing)
 
-[Channel Socket](./Channel-Socket.md)
+[Channel Socket](./Channel-Socket)
 
-[Channel Participation](./Channel-Participation.md)
+[Channel Participation](./Channel-Participation)
 
-[Message Delivery](./Message-Delivery.md)
+[Message Delivery](./Message-Delivery)
