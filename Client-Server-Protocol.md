@@ -35,7 +35,7 @@ When creating a channel or accepting an invitation, the user provides the member
 
 The information about a channel returned from [create](./Create-Channel) or from a [share code](./Share-Codes) includes a **transportUrl**.  If the client doesn't already have a websocket open to that URL, it will open one and use it to communicate on and about that channel.  Typically after leaving the last channel open on a websocket, the client will close that socket again.
 
-Multiple channels are multiplexed onto the same websocket based on a channel number in the message header.  Channel zero is the control channel, for the client to communicate to the server.  Other channel numbers are used to deliver messages to other channel members.
+Multiple channels are multiplexed onto the same websocket based on a channel number in the message header.  Channel zero is the control channel, for the client to communicate to the server.  Other channel numbers are used to deliver messages to other channel members. [details](./Channel-Sockets)
 
 ## Channel Messages
 
