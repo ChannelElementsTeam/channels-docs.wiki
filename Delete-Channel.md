@@ -17,4 +17,4 @@ POST /d/services
 {}
 ```
 
-If the channel is active (i.e., has active participants), they will received a notify-channel-deleted notification after which messages to that channel will not be accepted for delivery.
+If the channel is active (i.e., has active participants), they will receive a `notify-channel-deleted` notification after which messages to that channel will not be accepted for delivery.
