@@ -1,10 +1,8 @@
-# Accept Channel
-
-With information retrieved from a share code, the user may decide to accept the invitation.  To do this, an **accept** request is made using REST services. 
+With information retrieved from a share code, the user may decide to accept the invitation.  To do this, an **accept** request is made using REST services.
 
 This will look like this:
 
-```
+```json
 POST /d/services
 {
   "identity": {

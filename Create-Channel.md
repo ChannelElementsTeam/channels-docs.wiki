@@ -49,6 +49,7 @@ POST /d/services
 }
 
 200 OK
+{
   "channelAddress": "8YxT+llgukGNiYlOq8Wz/KU2soU=",
   "transportUrl": "ws://localhost:31111/transport/s1",
   "contract": {
