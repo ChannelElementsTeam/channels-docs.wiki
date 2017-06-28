@@ -70,11 +70,12 @@ Starting from scratch, here is how it all fits together to create a new channel 
 1. The client establishes an [identity](./Identities) for the user based on a private key
 1. A user [chooses a service provider](./Discovery) to host a new channel
 1. The client asks the service provider to [create a new channel](./Create-Channel)
-1. The client opens a websocket to the transportUrl in the resulting channel information
+1. The client [opens a websocket](./Channel-Sockets) to the transportUrl in the resulting channel information
 1. The client sends a [join](./Join-Channel) control channel message on the socket and waits for the corresponding join-reply.
 1. Using a REST service, the client makes a [share](./Share-Channel) request and gives it to someone else
 1. The invited user pastes the [share code](./Share-Codes) into their client and that client fetches it
 1. The user decides to accept and that client sends an [accept](./Accept-Channel) REST request to the serviceUrl in the invitation response
-1. That client opens a websocket to the transportUrl in the accept response
+1. That client [opens a websocket](./Channel-Sockets) to the transportUrl in the accept response
 1. That client sends a [join](./Join-Channel) control channel message on the socket using the channel address returned in the accept response.
-1. Either client can now send messages using their assigned channel and sender codes
+1. Either client can now send messages using their assigned channel and sender codes.
+1. When members join the channel, other participants will receive a [join-notification](./Join-Notification) and when they leave others will receive a [leave-notification](./Leave-Notification).
