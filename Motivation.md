@@ -1,4 +1,4 @@
-# Why create a new communication protocol?
+Why create a new communication protocol?
 
 ## Monopolies
 
