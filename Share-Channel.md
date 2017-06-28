@@ -11,8 +11,7 @@ POST /d/services
   "details": {
     "channel": "8m3ZlK7q3CU+wdNqXrNy0kwmnL4=",
     "extensions": {
-      "name": "Bob",
-      "sharing": true
+      "description": "You'll find this conversation exciting!"
     }
   }
 }
