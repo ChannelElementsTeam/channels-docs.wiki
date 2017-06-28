@@ -19,22 +19,22 @@ Channels are multiplexed together on a _channel socket_ between a client and the
 Let's start from a new ChannelElements client that has no prior association to any specific service provider, and see what it takes to get a channel up and running.  The client proceeds as follows, using input from the user when necessary:
 
 1. [select a channel contract](./Channel-Contracts)
-1. [select a service provider](./Selecting-a-service-provider)
-1. [create a channel](./Creating-a-channel)
+1. [select a service provider](./Discovery)
+1. [create a channel](./Create-Channel)
 1. [open a socket](./Channel-Sockets)
-1. [join the channel](./Joining-a-channel)
+1. [join the channel](./Join-Channel)
 
 When the channel is to be shared with someone else:
 
-1. [get a sharing code](./Sharing-a-channel)
+1. [get a sharing code](./Share-Channel)
 1. make that share code available to one or more other people (through any means of communicating a URL, including a different channel)
 
 Someone with the share code gives it to their client which will:
 
 1. [fetch information about the share code](./Using-a-share-code)
-1. [accept the invitation](./Accept-an-invitation)
+1. [accept the invitation](./Accept-Channel)
 1. [open a socket](./Channel-Sockets)
-1. [join the channel](./Joining-a-channel)
+1. [join the channel](./Join-Channel)
 1. [fetch history](./Channel-History)
 
 When anyone joins or leaves a channel, the channel server will deliver in-band control notifications telling other active participants about that change.  In this way, each client can keep track of presence of members in each channel.

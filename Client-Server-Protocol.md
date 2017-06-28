@@ -25,11 +25,11 @@ Supported requests include:
 
 ## Channel Contract
 
-When creating a channel, the client includes a "contract" that defines how each party (members and switch) must behave.  The contract can even define pricing and other related information.  The client proposes the contract to the server when creating the channel.  The server can accept or reject the proposed contract.  If rejected, the server can provide a revised contract that would be acceptable. The contract is also available in information returned in the [invitation](./Share-Codes) so that other users can decide before accepting that invitation. [details](./Channel-Contract)
+When creating a channel, the client includes a "contract" that defines how each party (members and switch) must behave.  The contract can even define pricing and other related information.  The client proposes the contract to the server when creating the channel.  The server can accept or reject the proposed contract.  If rejected, the server can provide a revised contract that would be acceptable. The contract is also available in information returned in the [invitation](./Share-Codes) so that other users can decide before accepting that invitation.
 
 ## Membership Contract
 
-When creating a channel or accepting an invitation, the user provides the membership contract to the server.  The server can accept or reject the request if that contract is unacceptable.  This is a contract between the client and server and is not visible to anyone else.  [details](./Membership-Contract)
+When creating a channel or accepting an invitation, the user provides the membership contract to the server.  The server can accept or reject the request if that contract is unacceptable.  This is a contract between the client and server and is not visible to anyone else.
 
 ## Channel Sockets
 
