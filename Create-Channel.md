@@ -1,8 +1,9 @@
+<!-- markdownlint-disable MD041 -->
 To create a channel, a client issues a REST request to a service provider containing the information needed to establish that channel.  If the provider returns a 200 success code, the channel has been created and is available for use.
 
 For example, imagine a user, Bob, who wants to create a channel.  He provides his identification information and his private key to his client who generates the following identification information:
 
-```
+```json
 {
   "address": "KgHh7b/nohPh2hUt8AtPEg/FqkE=",
   "publicKey": "-----BEGIN PUBLIC KEY-----\nMDYwEAYHKoZIzj0CAQYFK4EEAAoDIgACc+tS8NMsSNzkCKpkFqUe9m6k2xAabDCd\nVTHdWQFDvx0=\n-----END PUBLIC KEY-----",
@@ -19,7 +20,7 @@ The client send uses JWS to sign this identification information and is ready to
 
 Notice that the identity field in the request includes both Bob's public key (since the server does not know him yet) and the base64-encoded signature.  When decoded using the public key, the server (and other members) will have the full set of identification as well as assurance that whoever has the associated private key has signed it.
 
-```
+```json
 POST /d/services
 {
   "type": "create",
@@ -89,5 +90,3 @@ POST /d/services
   "lastUpdated": 1498516556733
 }
 ```
-
-hello
