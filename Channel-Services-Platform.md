@@ -8,7 +8,7 @@ In Channels, we chose to make the service provider a full part of the protocol, 
 
 The service provider job is to host channels:
 
-* manage the membership of the channel (i.e., the public keys of those permitted to access the channel along with whatever supplementary identification information about the users that is provided), 
+* manage the membership of the channel (i.e., the public keys of those permitted to access the channel along with whatever supplementary identification information about the users that is provided),
 * accept websocket connections from members that wish to participate in channels hosted by that provider, and
 * provide switching services -- delivering messages between participants
 
@@ -21,7 +21,7 @@ A client will propose a channel contract to a provider.  They may reject it, acc
 
 ## Client-Provider Protocol
 
-Clients interact with service providers using REST APIs over https and, later, using websockets.  
+Clients interact with service providers using REST APIs over https and, later, using websockets.
 
 Review each of the following parts of this protocol:
 
