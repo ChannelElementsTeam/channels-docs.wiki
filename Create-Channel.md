@@ -1,5 +1,3 @@
-# Create Channel
-
 To create a channel, a client issues a REST request to a service provider containing the information needed to establish that channel.  If the provider returns a 200 success code, the channel has been created and is available for use.
 
 For example, imagine a user, Bob, who wants to create a channel.  He provides his identification information and his private key to his client who generates the following identification information:

@@ -13,7 +13,7 @@ To participate, a user must have an identity (or multiple) that is based on a pu
 There is no sign-up, registration, or sign-in process between client and server.  A client uses REST services to request actions from the server and each request includes a signed identity.  For a given service provider, the discovery and share code responses include a URL to access the REST services.  All requests are made to the same URL.  All requests are POSTs and contains a JSON-encoded body.  All responses are JSON-encoded.  All strings are UTF-8 encoded.  
 
 Supported requests include:
-* [create](./Create-Channel)
+* [create](./Create-Channel.md)
 * [accept](./Accept-Channel.md)
 * [share](./Share-Channel.md)
 * [delete](./Delete-Channel.md)
