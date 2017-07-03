@@ -14,7 +14,7 @@ This is a bit like an anonymous email/chat system.  Each "channel" created can h
 
 ## Core Concepts
 
-A channel is for a conversation between two or more people made up of messages.  Channels are multiplexed onto websockets.  Users are identified to the network using only their public key.  Contracts define how a channel is used.  A new currency, ChannelCoin, is a lightweight way for anyone, including end users to price the value they are offering.  And components make the experience better, while enforcing what users do and don't want to see.  [read more](./Core-Concepts)
+A channel is for a conversation between two or more people made up of messages.  Channels are multiplexed onto websockets.  Users are identified to the network using only their public key.  Contracts define how a channel is used.  Virtual banks are used for making micro-payments, backed by ChannelCoin crypto-currency.  Components make the experience better, while enforcing what users do and don't want to see.  [read more](./Core-Concepts)
 
 ## Architecture
 
@@ -24,18 +24,22 @@ Users choose a client, choose the type (contract) for the channel they want, cho
 
 Client needs a domain name to "discover" a server.  REST services are used to create a channel, get a share code, and accept an invitation.  Channels are multiplexed over a websocket.  Control channel messages are used to join and leave channels and for presence (and other) notifications.  [read more](./Client-Server-Protocol)
 
+## Banking Protocol
+
+Most entities in the Channels network make and/or accept payments.  These payments are made through a banking system that is part of the network.  Each bank offers "accounts" to anyone that are ultimately backed by a ChannelCoin account in the blockchain.  Account holders can request transfers, withdrawals and deposits.  (./Banking-Protocol)
+
 ## Channel Services
 
-Service providers play an important but limited role in the network.  Anyone can host their own service provider, interoperable with all clients.  Their job is to host channels, managing membership, delivering messages, and storing history.  [read more](./Channel-Services-Platform)
+Service providers play an important but limited role in the network.  Anyone can host their own service provider, interoperable with all clients.  Their job is to host channels, managing membership, delivering messages, and storing history.
 
 ## Client Platform
 
-Anyone can build an interoperable client.  Each client may present conversations in a unique way.  Conversations themselves are containers for "cards" composed and sent by you and other participants -- simple or fully interactive web components.  These "channel components" can be loaded from GitHub directly into the client. [read more](./Client-Platform)
+Anyone can build an interoperable client.  Each client may present conversations in a unique way.  Conversations themselves are containers for "cards" composed and sent by you and other participants -- simple or fully interactive web components.  These "channel components" can be loaded from GitHub directly into the client.
 
 ## Channel Contracts
 
-To create a channel, you define a contract using a template.  Each template is a GitHub project that includes a web component that creates the data to be sent to the service provider to create the channel, and shared with others defining what they can and can't do, and what, if anything, anyone needs to pay.  [read more](./Channel-Contracts)
+To create a channel, you define a contract using a template.  Each template is a GitHub project that includes a web component that creates the data to be sent to the service provider to create the channel, and shared with others defining what they can and can't do, and what, if anything, anyone needs to pay.
 
 ## Channel Components
 
-A channel component is a special web component that conforms to an API we define.  It is how content is exchanged between users in a channel.  Channel components are crucial:  they allow innovative new ways to communicate and collaborate; and they allow the contract to be enforced, constraining how people are expected or allowed to communicate.  [read more](./Channel-Components)
+A channel component is a special web component that conforms to an API we define.  It is how content is exchanged between users in a channel.  Channel components are crucial:  they allow innovative new ways to communicate and collaborate; and they allow the contract to be enforced, constraining how people are expected or allowed to communicate.  Components are also intertwined with payments.

@@ -31,7 +31,7 @@ When the channel is to be shared with someone else:
 
 Someone with the share code gives it to their client which will:
 
-1. [fetch information about the share code](./Using-a-share-code)
+1. [fetch information about the share code](./Share-Codes)
 1. [accept the invitation](./Accept-Channel)
 1. [open a socket](./Channel-Sockets)
 1. [join the channel](./Join-Channel)
