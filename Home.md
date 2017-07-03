@@ -26,7 +26,7 @@ Client needs a domain name to "discover" a server.  REST services are used to cr
 
 ## Banking Protocol
 
-Most entities in the Channels network make and/or accept payments.  These payments are made through a banking system that is part of the network.  Each bank offers "accounts" to anyone that are ultimately backed by a ChannelCoin account in the blockchain.  Account holders can request transfers, withdrawals and deposits.  (./Banking-Protocol)
+Most entities in the Channels network make and/or accept payments.  These payments are made through a banking system that is part of the network.  Each bank offers "accounts" to anyone that are ultimately backed by a ChannelCoin account in the blockchain.  Account holders can request transfers, withdrawals and deposits.  [details](./Banking-Protocol)
 
 ## Channel Services
 
