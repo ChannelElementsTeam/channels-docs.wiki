@@ -74,7 +74,7 @@ Aside from the Bank Description, all REST requests to banking services are POSTs
 
 All of these POST bodies are JSON-encoded and follow a similar structure:
 
-``` json
+``` text
 {
   type: string;
   identity: SignedKeyIdentity | SignedAddressIdentity;
