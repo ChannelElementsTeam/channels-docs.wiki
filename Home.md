@@ -10,7 +10,7 @@ Our motivation as developers is to re-introduce innovation into internet communi
 
 ## How It Looks to an End User
 
-This is a bit like an anonymous email/chat system.  Each "channel" created can have any number of people and can be shared using a share code.  The channel keeps its "history" to help those arriving late.  Instead of sending a message, you send a "card" -- which can be a project on GitHub.  Cards can be simple or complex -- including fully interactive "apps" right in the channel.
+This is a bit like an anonymous email/chat system.  Each "channel" created can have any number of people and can be shared using a share code.  The channel keeps its "history" to help those arriving late.  Instead of sending a message, you send a "card" -- which is a project on GitHub that defines certain kinds of [web components](https://www.webcomponents.org/introduction).  Cards can be simple or complex -- including fully interactive "apps" right in the channel.
 
 ## Core Concepts
 
