@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Channel Elements (or just "Channels") is a new distributed open-source communication network concept.  Think about it as a successor to email and chat, but it goes much further than that.  It is deeply integrated with a new crypto-currency called ChannelCoin powering new possibilities for personal and business communications, and giving a way for developers to get paid.
+Channels is a new distributed open-source communication network concept.  Think about it as a successor to email and chat, but it goes much further than that.  It is deeply integrated with a new crypto-currency called ChannelCoin powering new possibilities for personal and business communications, and giving a way for developers to get paid.
 
 ## Motivation
 
