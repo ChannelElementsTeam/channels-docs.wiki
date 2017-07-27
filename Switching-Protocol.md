@@ -12,10 +12,11 @@ To participate, a user must have an identity (or multiple) that is based on a pu
 
 ## REST Services
 
-There is no sign-up, registration, or sign-in process between client and server.  A client uses REST services to request actions from the server and each request includes a signed identity.  For a given service provider, the discovery and share code responses include a URL to access the REST services.  All requests are made to the same URL.  All requests are POSTs and contains a JSON-encoded body.  All responses are JSON-encoded.  All strings are UTF-8 encoded.
+There is no sign-in process between client and server.  A client uses REST services to request actions from the server and each request includes a signed identity.  For a given service provider, the discovery and share code responses include a URL to access the REST services.  All requests are made to the same URL.  All requests are POSTs and contains a JSON-encoded body.  All responses are JSON-encoded.  All strings are UTF-8 encoded.
 
 Supported requests include:
 
+* [register-user](./Register-User)
 * [create](./Create-Channel)
 * [accept](./Accept-Channel)
 * [share](./Share-Channel)
@@ -69,6 +70,7 @@ Starting from scratch, here is how it all fits together to create a new channel 
 
 1. The client establishes an [identity](./Identities) for the user based on a private key
 1. A user [chooses a service provider](./Discovery) to host a new channel
+1. The user [registers](./Register-User) with the service provider
 1. The client asks the service provider to [create a new channel](./Create-Channel)
 1. The client [opens a websocket](./Channel-Sockets) to the transportUrl in the resulting channel information
 1. The client sends a [join](./Join-Channel) control channel message on the socket and waits for the corresponding join-reply.

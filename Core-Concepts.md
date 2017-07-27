@@ -2,15 +2,21 @@
 
 Channels is a distributed network that enables distributed communication apps.  When we use the term "distributed" here, we mean that there is no central authority.  Anyone is free to implement any part of the system, and all implementations that follow our specifications will interoperate.  Everyone is free to compete in offering products, services, and components.
 
-The Channels network includes "switches" -- internet hosts that act as multicast relays -- that can be implemented and/or managed by anyone who wants to offer that service. Clients interconnect directly with multiple switching providers concurrently, so there is no lock-in to a single  provider, nor any single point of failure.
+The Channels network is made up of six different types of entities:  clients, switches, cards, card registries, banks, and a mint.  Anyone is free to create their own implementations of any of these entities.  As long as the implementation conforms to the protocols described here, they should be interoperable with other implementations.  And anyone is free to offer one or more of these services using any implementation they want to use and can charge any amount they want for using that service.
 
 ## Channel
 
-The central concept in this network is a **channel**.  A channel is a way for users to exchange information -- offline (like email), online (like chat), or real-time (like video conferencing).  A channel has a set of _members_.  We call members that are currently active on the channel _participants_.  There can be one, two, or any number of members and/or participants.  Anyone can create a channel if they can find a provider that will host it.  The provider is responsible for delivering _messages_ between participants.  On some channels, the provider may be able to provide a full or partial history of messages to members that join (or rejoin) a channel.
+The central concept in this network is a **channel**.  A channel is a way for users to exchange information -- offline (like email), online (like chat), or real-time (like video conferencing).  A channel has a set of _members_.  We call members that are currently active on the channel _participants_.  There can be one, two, or any number of members and/or participants.  Anyone can create a channel if they can find a switch that will host it.  The switch is responsible for delivering _messages_ between participants.  On some channels, the switch may be able to provide a full or partial history of messages to members that join (or rejoin) a channel.
+
+## Cards
+
+The second unique concept in Channels is based on web components.  In a distributed network, a classic problem is the "lowest common denominator" effect.  That is, if 10 users are trying to have a conversation, you need to limit communication based on the abilities of the least-able client.  For example, if we are using a distributed group chat application -- some may be using a client with a nifty feature that enables screen sharing, for example.  But that can't happen if one of the participants is using a client that doesn't support that feature.
+
+We solve this problem using _dynamic web components_.  Instead of just communicating the _data_ when sending a message, you also communicate the _card_ you need to view (or even interact) with that data.  Web components is a browser technology that is now standardized and enables new components to be dynamically introduced into a web page.  Even if you're using a native client, you can use a browser component in the UI to take advantage of this.
 
 ## Open
 
-Channels is a set of protocols governing how clients talk to service providers, how channels are negotiated, how components are exchanged, and more.  But in order to foster development we are also building full open-source reference implementations of the various pieces -- each separately.  Our goal is to encourage a community of like-minded developers to work together to establish a strong footing.
+Channels is a set of protocols governing how clients talk to service providers, how certain service providers talk to each other, how channels are negotiated, how components are exchanged, and more.  But in order to foster development we are also building full open-source reference implementations of the various pieces -- each separately.  Our goal is to encourage a community of like-minded developers to work together to establish a strong footing.
 
 ## Simple and Secure
 
@@ -30,7 +36,7 @@ If you want a way for anyone to contact you, you are free to create a many-to-on
 
 ## Contracts
 
-The two most important new concepts unique to Channels are _contracts_ and _components_ and these are deeply intertwined.
+The two most important new concepts unique to Channels are _contracts_ and _cards_ and these are deeply intertwined.
 
 When someone creates a channel, they enter into a contract with a provider.  That contract governs what both sides can expect for services on that channel:  performance, capacity, latency, features, storage, etc.  And pricing.  We're used to "free" internet services.  But they're not really free, are they?  So the user and provider agree on how much the user will have to pay for those services.  The channel creator is responsible for the full cost of the contract.
 
@@ -45,9 +51,3 @@ As soon as one talks about pricing and contracts, one immediately faces the issu
 We need a new currency because of the nature of this network and how exchanges are made.  In this network there may be thousands of "transactions" per second.  (Consider a contract where someone has to pay 1/1000th of a coin to send a message, or is paid 1/5000th of a coin to receive one.)  Using conventional blockchain transactions would not work.
 
 Also, we want to create the right conditions for this network to flourish, and requiring everyone on the network to maintain blockchain currency accounts from the beginning would be a prohibitive barrier to new users.  This is another way in which ChannelCoin is critical.
-
-## Components
-
-The second unique new concept in Channels is based on web components.  In a distributed network, a classic problem is the "lowest common denominator" effect.  That is, if 10 users are trying to have a conversation, you need to limit communication based on the abilities of the least-able client.  For example, if we are using a distributed group chat application -- some may be using a client with a nifty feature that enables screen sharing, for example.  But that can't happen if one of the participants is using a client that doesn't support that feature.
-
-We solve this problem using _dynamic web components_.  Instead of just communicating the _data_ when sending a message, you also communicate the _component_ you need to view (or even interact) with that data.  Web components is a browser technology that is now standardized and enables new components to be dynamically introduced into a web page.  Even if you're using a native client, you can use a browser component in the UI to take advantage of this.
